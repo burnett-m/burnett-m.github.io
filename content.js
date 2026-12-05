@@ -53,7 +53,7 @@ window.SITE = {
     },
     {
       title: "Linear Regression of Annual Mean Nightlights in Metro Vancouver 1992-2013",
-      image: "maps/Vancouver_NightlightsLinReg.png",
+      image: "maps/Vancouver_NightlightsLinReg.jpg",
       description: "Linear regression analysis of annual mean nightlight intensity in Metro Vancouver from 1992 to 2013.",
       tags: ["Remote Sensing", "Linear Regression", "Time Series", "R"],
       year: "2022"
