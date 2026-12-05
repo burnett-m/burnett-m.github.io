@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Maps and geospatial scripts portfolio">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/prism-tomorrow.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" id="brand"></a>
+      <nav>
+        <a href="#maps">Maps</a>
+        <a href="#scripts">Scripts</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow" id="role"></p>
+        <h1 id="name"></h1>
+        <p class="tagline" id="tagline"></p>
+        <div class="links" id="links"></div>
+      </div>
+    </section>
+
+    <section id="maps" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Maps</h2>
+          <p>Click a map to view it full size.</p>
+        </div>
+        <div class="map-grid" id="map-grid"></div>
+      </div>
+    </section>
+
+    <section id="scripts" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Scripts</h2>
+          <div class="filters" id="filters" role="tablist" aria-label="Filter scripts by language">
+            <button class="chip active" data-lang="all">All</button>
+            <button class="chip" data-lang="python">Python</button>
+            <button class="chip" data-lang="r">R</button>
+          </div>
+        </div>
+        <div class="script-grid" id="script-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap about">
+        <div>
+          <h2>About</h2>
+          <div id="about-text"></div>
+        </div>
+        <div>
+          <h3>Tools &amp; skills</h3>
+          <ul class="skills" id="skills"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><span id="footer-text"></span></div>
+  </footer>
+
+  <!-- Map lightbox -->
+  <dialog id="lightbox" class="lightbox" aria-label="Map viewer">
+    <button class="close" data-close aria-label="Close">&times;</button>
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption><strong id="lb-title"></strong><span id="lb-desc"></span></figcaption>
+    </figure>
+  </dialog>
+
+  <!-- Code viewer -->
+  <dialog id="code-viewer" class="code-viewer" aria-label="Script viewer">
+    <div class="cv-head">
+      <div>
+        <span class="badge" id="cv-lang"></span>
+        <strong id="cv-title"></strong>
+        <span class="cv-file" id="cv-file"></span>
+      </div>
+      <div class="cv-actions">
+        <button class="btn" id="cv-copy">Copy</button>
+        <a class="btn" id="cv-download" download>Download</a>
+        <button class="close" data-close aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <pre><code id="cv-code"></code></pre>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="assets/vendor/prism.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
