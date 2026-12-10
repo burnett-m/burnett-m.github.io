@@ -65,6 +65,13 @@ window.SITE = {
      language: "python" or "r" (controls the badge, filter and highlighting) */
   scripts: [
     {
+      title: "Segmentation Scoring Model Builder and Deployer",
+      file: "scripts/segmentation_score.py",
+      language: "python",
+      description: "Reads LAZ data and shapefiles, clips and produces voxel features using gap fractions, and tests several classifiers with the data before selecting the optimal model for deployment.",
+      tags: ["LASTools", "AWS / boto3", "regex", "LiDAR"]
+    },
+    {
       title: "Second LAZ point cloud cleaning step",
       file: "scripts/process_tiles.py",
       language: "python",
